@@ -126,6 +126,9 @@ Follow me if you like Artificial Intelligence, Gaming and cool projects. I promi
 
 ## YouTube Videos
 
+- [Memory-Aware Agent Harnesses for Anti-Money Laundering — Nacho Martinez, Oracle](https://www.youtube.com/watch?v=KtBivPzmOM8) *(AI Engineer New York, Oct 2026)*
+- [INNOSFERA #26 | OPEN SOURCE: por qué China nos salva de la distopía | Nacho Martínez](https://www.youtube.com/watch?v=Rjx9tv0SOz4) *(Innosfera Podcast, Sep 2026)*
+- [Total Recall: Agent Memory and Harness Engineering — Ignacio Martinez, Oracle](https://www.youtube.com/watch?v=xs-ob87TTzg) *(AI Engineer World's Fair, Jun 2026)*
 - [AI Webinar with Oracle (Ep 8) – MongoDB to Oracle – Switch and Use AI on your data and App](https://www.youtube.com/watch?v=9fWMl70HYPQ) *(AICamp, Sep 2025)*
 - [Cloud Coaching – Java meets Generative AI](https://www.youtube.com/watch?v=cn09bvgxcIY) *(Oracle Developers, Jun 2024)*
 - [Ep5 T3 – con Nacho Martínez sobre IA con Oracle](https://www.youtube.com/watch?v=cypL1LBQBUU) *(T3 Spanish Podcast, Mar 2024)*
