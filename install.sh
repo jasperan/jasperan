@@ -43,9 +43,13 @@ print_banner() {
 
 clone_repo() {
     if [ -d "$INSTALL_DIR" ]; then
-        warn "Directory $INSTALL_DIR already exists"
+        if ! git -C "$INSTALL_DIR" rev-parse --is-inside-work-tree >/dev/null 2>&1 \
+           || [ "$(git -C "$INSTALL_DIR" remote get-url origin 2>/dev/null)" != "$REPO_URL" ]; then
+            fail "Refusing to use $INSTALL_DIR: not a verified clone of $REPO_URL"
+        fi
         info "Pulling latest changes..."
-        (cd "$INSTALL_DIR" && git pull origin "$BRANCH" 2>/dev/null) || true
+        git -C "$INSTALL_DIR" pull --ff-only origin "$BRANCH" || fail "Update failed for $INSTALL_DIR"
+        rm -rf "$INSTALL_DIR/.venv"   # recreate from the verified checkout only
     else
         info "Cloning repository..."
         git clone --depth 1 -b "$BRANCH" "$REPO_URL" "$INSTALL_DIR" || fail "Clone failed. Check your internet connection."
