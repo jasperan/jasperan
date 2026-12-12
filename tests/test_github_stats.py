@@ -48,6 +48,17 @@ class AsyncContractTests(unittest.TestCase):
                     self.assertFalse(blocking, f"{module}:{node.lineno} calls time.sleep")
 
 
+@contextlib.contextmanager
+def stubbed_sleep():
+    """asyncio.sleep is recorded instead of awaited; a blocking time.sleep fails the test at once."""
+    with (
+        mock.patch.object(github_stats.asyncio, "sleep", mock.AsyncMock()) as sleep,
+        mock.patch.object(github_stats.time, "sleep", side_effect=AssertionError("blocking time.sleep")),
+        contextlib.redirect_stdout(io.StringIO()),
+    ):
+        yield sleep
+
+
 class FakeResponse:
     def __init__(self, headers=None, payload=None, status=200):
         self.headers = headers or {}
@@ -71,11 +82,8 @@ class RateLimitTests(unittest.IsolatedAsyncioTestCase):
         self.queries = Queries("octocat", "token", None)
 
     async def pause(self, headers):
-        """Run check_rate_limit with asyncio.sleep stubbed; returns the delays it asked for."""
-        with (
-            mock.patch.object(github_stats.asyncio, "sleep", mock.AsyncMock()) as sleep,
-            contextlib.redirect_stdout(io.StringIO()),
-        ):
+        """Run check_rate_limit with sleeping stubbed; returns the delays it asked for."""
+        with stubbed_sleep() as sleep:
             await self.queries.check_rate_limit(headers)
         return [call.args[0] for call in sleep.await_args_list]
 
@@ -117,10 +125,7 @@ class RateLimitTests(unittest.IsolatedAsyncioTestCase):
     async def test_rest_queries_pause_on_rate_limit_headers(self):
         headers = {"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": str(time.time() + 10)}
         queries = Queries("octocat", "token", FakeSession(FakeResponse(headers, {"views": []})))
-        with (
-            mock.patch.object(github_stats.asyncio, "sleep", mock.AsyncMock()) as sleep,
-            contextlib.redirect_stdout(io.StringIO()),
-        ):
+        with stubbed_sleep() as sleep:
             result = await queries.query_rest("/repos/octocat/a/traffic/views")
         self.assertEqual(result, {"views": []})
         self.assertEqual(len(sleep.await_args_list), 1)
