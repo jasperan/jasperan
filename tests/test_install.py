@@ -224,6 +224,7 @@ class FreshAndRepeatInstallTests(InstallerTestCase):
         self.assert_installed(proc)
         self.assertTrue(any(REPO_URL in call for call in self.sb.calls("git[clone]")), self.sb.calls())
         self.assertTrue((target / ".git").is_dir())
+        self.assertTrue((target / ".venv" / "bin" / "activate").is_file(), "the installer prints this path")
 
     def test_failed_clone_stops_the_install(self):
         proc = self.sb.run(self.sb.root / "fresh", net_fail=True)
