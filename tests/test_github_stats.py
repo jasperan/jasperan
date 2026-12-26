@@ -132,5 +132,25 @@ class RateLimitTests(unittest.IsolatedAsyncioTestCase):
         self.assertAlmostEqual(sleep.await_args.args[0], 11, delta=2)
 
 
+class ViewsTests(unittest.IsolatedAsyncioTestCase):
+    DENIED = {"message": "Must have push access to repository", "status": "403"}
+
+    async def views(self, *payloads):
+        stats = Stats("octocat", "token", FakeSession(*(FakeResponse(payload=p) for p in payloads)))
+        stats._repos = {f"octocat/{i}" for i in range(len(payloads))}
+        with contextlib.redirect_stderr(io.StringIO()):
+            return await stats.views
+
+    async def test_sums_readable_repos_and_skips_denied_ones(self):
+        self.assertEqual(await self.views({"views": [{"count": 3}, {"count": 4}]}, self.DENIED), 7)
+
+    async def test_reports_zero_when_traffic_is_readable_but_empty(self):
+        self.assertEqual(await self.views({"views": []}, self.DENIED), 0)
+
+    async def test_fails_instead_of_reporting_zero_when_every_repo_is_denied(self):
+        with self.assertRaisesRegex(RuntimeError, "no traffic data"):
+            await self.views(self.DENIED, self.DENIED)
+
+
 if __name__ == "__main__":
     unittest.main()

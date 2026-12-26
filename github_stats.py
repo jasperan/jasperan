@@ -488,11 +488,23 @@ Languages:
             return self._views
 
         total = 0
+        readable = 0
         repo_list = await self.repos
         for repo in tqdm(repo_list, desc="Fetching Traffic Stats"):
             r = await self.queries.query_rest(f"/repos/{repo}/traffic/views")
-            for view in r.get("views", []):
+            # Repos the user can't push to answer with an error object instead
+            if "views" not in r:
+                continue
+            readable += 1
+            for view in r["views"]:
                 total += view.get("count", 0)
+
+        if repo_list and not readable:
+            raise RuntimeError(
+                "GitHub returned no traffic data for any repository. ACCESS_TOKEN "
+                "needs the 'repo' scope (classic) or read access to "
+                "Administration (fine-grained)."
+            )
 
         self._views = total
         return total
