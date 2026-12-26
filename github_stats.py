@@ -325,8 +325,10 @@ Languages:
                 if name in self._repos or name in self._exclude_repos:
                     continue
                 self._repos.add(name)
-                self._stargazers += repo.get("stargazers").get("totalCount", 0)
-                self._forks += repo.get("forkCount", 0)
+                # Repos of other people only count as contributions
+                if name.split("/")[0].lower() == self.username.lower():
+                    self._stargazers += repo.get("stargazers").get("totalCount", 0)
+                    self._forks += repo.get("forkCount", 0)
 
                 for lang in repo.get("languages", {}).get("edges", []):
                     lang_name = lang.get("node", {}).get("name", "Other")
@@ -373,7 +375,7 @@ Languages:
     @property
     async def stargazers(self) -> int:
         """
-        :return: total number of stargazers on user's repos
+        :return: total number of stargazers on repos the user owns
         """
         if self._stargazers is not None:
             return self._stargazers
@@ -384,7 +386,7 @@ Languages:
     @property
     async def forks(self) -> int:
         """
-        :return: total number of forks on user's repos
+        :return: total number of forks of repos the user owns
         """
         if self._forks is not None:
             return self._forks

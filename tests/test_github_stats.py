@@ -132,6 +132,24 @@ class RateLimitTests(unittest.IsolatedAsyncioTestCase):
         self.assertAlmostEqual(sleep.await_args.args[0], 11, delta=2)
 
 
+class OwnedReposTests(unittest.IsolatedAsyncioTestCase):
+    async def test_stars_and_forks_of_other_peoples_repos_are_left_out(self):
+        def page(*repos):
+            nodes = [{"nameWithOwner": n, "stargazers": {"totalCount": s}, "forkCount": f} for n, s, f in repos]
+            return {"nodes": nodes, "pageInfo": {"hasNextPage": False}}
+
+        viewer = {
+            "name": "Octo Cat",
+            "repositories": page(("OctoCat/mine", 5, 2), ("org/shared", 100, 50)),
+            "repositoriesContributedTo": page(("someone/popular", 40000, 900)),
+        }
+        stats = Stats("octocat", "token", None)
+        stats.queries.query = mock.AsyncMock(return_value={"data": {"viewer": viewer}})
+        with contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual((await stats.stargazers, await stats.forks), (5, 2))
+        self.assertEqual(await stats.repos, {"OctoCat/mine", "org/shared", "someone/popular"})
+
+
 class ViewsTests(unittest.IsolatedAsyncioTestCase):
     DENIED = {"message": "Must have push access to repository", "status": "403"}
 
