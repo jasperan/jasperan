@@ -18,10 +18,34 @@ Follow me if you like Artificial Intelligence, Gaming and cool projects. I promi
 
 ## 🎓 Courses
 
+- [Building Adaptive AI Agents](https://www.deeplearning.ai/courses/building-adaptive-ai-agents) *(DeepLearning.AI x Oracle, 2026)*. Co-instructor with Casius Lee. Turn agent traces into reusable skills, retrieve context with a code knowledge graph, and learn when fine-tuning is worth it.
 - [Agent Memory: Building Memory-Aware Agents](https://www.deeplearning.ai/short-courses/agent-memory-building-memory-aware-agents/) *(DeepLearning.AI x Oracle, 2026)*. Co-instructor with Richmond Alake. Build persistent memory systems for AI agents using Oracle AI Database, LangChain, and LLM-powered pipelines.
+
+| Building Adaptive AI Agents | Agent Memory |
+| :---: | :---: |
+| [![Building Adaptive AI Agents, with Nacho Martinez and Casius Lee](./course-adaptive-agents.jpg)](https://www.deeplearning.ai/courses/building-adaptive-ai-agents) | [![Agent Memory: Building Memory-Aware Agents, with Richmond Alake and Nacho Martinez](./course-agent-memory.jpg)](https://www.deeplearning.ai/short-courses/agent-memory-building-memory-aware-agents/) |
 
 ![deeplearning.ai x Oracle - Building Memory Aware Agents](https://github.com/user-attachments/assets/e102338e-be2a-4d79-bc57-fe17a5484fee)
     > [Richmond Alake](https://github.com/richmondalake), Brendan Brown, [Andrew Ng](https://github.com/andrewyng) and I, San Francisco, 2026
+
+### 🎤 My AI Engineer Talks
+
+| World's Fair, San Francisco (Jun 2026) | New York (Oct 2026) |
+| :---: | :---: |
+| [![Nacho Martinez on stage at AI Engineer World's Fair 2026](./talk-ai-engineer-worlds-fair-2026.jpg)](https://www.youtube.com/watch?v=xs-ob87TTzg) | [![Nacho Martinez presenting his workshop at AI Engineer New York 2026](./talk-ai-engineer-new-york-2026.jpg)](https://www.youtube.com/watch?v=KtBivPzmOM8) |
+| [Total Recall: Agent Memory and Harness Engineering](https://www.youtube.com/watch?v=xs-ob87TTzg) | [Memory-Aware Agent Harnesses for Anti-Money Laundering](https://www.youtube.com/watch?v=KtBivPzmOM8) |
+
+## 📝 My Oracle Blogs
+
+- [Your AI Agent wants your data, part 2](https://blogs.oracle.com/developers/your-ai-agent-wants-your-data-part-2) *(Oct 2026, also [in Japanese](https://blogs.oracle.com/oracle4engineer/ja-your-ai-agent-wants-your-data-part-2))*
+- [Your AI Agent wants your data](https://blogs.oracle.com/developers/your-ai-agent-wants-your-data) *(Sep 2026)*
+- [We just launched a new course on how to Build Adaptive AI Agents](https://blogs.oracle.com/developers/we-just-launched-a-new-course-on-how-to-build-adaptive-ai-agents) *(with Casius Lee, Aug 2026)*
+- [16 Ways to make a Small Language Model think bigger](https://blogs.oracle.com/developers/16-ways-to-make-a-small-language-model-think-bigger) *(Apr 2026)*
+- [Build an Ultra-Lightweight, Local-First AI Assistant with Persistent Memory](https://blogs.oracle.com/developers/build-an-an-ultra-lightweight-personal-ai-assistant) *(Apr 2026)*
+- [Agent Reasoning: The Thinking Layer](https://blogs.oracle.com/developers/agent-reasoning-the-thinking-layer) *(Mar 2026)*
+- [Build a Scalable Multi Agent RAG system with A2A Protocol and LangChain](https://blogs.oracle.com/developers/build-a-scalable-multi-agent-rag-system-with-a2a-protocol-and-langchain) *(Feb 2026)*
+- [Building a Multi-Agent AI Application on Oracle Cloud Infrastructure](https://blogs.oracle.com/developers/agentic-rag-enterprisescale-multiagent-ai-system-on-oracle-cloud-infrastructure) *(Apr 2025)*
+- [Streamlining data integration and automation using Python: A case study with Oracle and generative AI](https://blogs.oracle.com/ai-and-datascience/streamlining-data-integration-and-automation-using-python) *(with Michelle Meng, Oct 2024)*
 
 ## 🏆 My Stats
 
@@ -123,6 +147,8 @@ Follow me if you like Artificial Intelligence, Gaming and cool projects. I promi
 - Kubecon Atlanta, Georgia, November 2025 (Agent2Agent Protocol Integration in a Multi-Agent RAG System​)
 - AICamp San Francisco, California, February 2026 - Memory Engineering
 - DevWeek San Jose, California, February 2026 - [Building the Brain and Backbone of Enterprise Agents](https://github.com/oracle-devrel/oracle-ai-developer-hub/blob/main/guides/brain_backbone_enterprise_agents_devweek_sf_2026.pdf)
+- AI Engineer World's Fair, San Francisco, California, June 2026 - [Total Recall: Agent Memory and Harness Engineering](https://www.youtube.com/watch?v=xs-ob87TTzg)
+- AI Engineer New York, October 2026 - [Memory-Aware Agent Harnesses for Anti-Money Laundering](https://www.youtube.com/watch?v=KtBivPzmOM8)
 
 ## YouTube Videos
 
