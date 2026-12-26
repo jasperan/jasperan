@@ -65,9 +65,9 @@ Follow me if you like Artificial Intelligence, Gaming and cool projects. I promi
 [![picooraclaw](https://img.shields.io/github/stars/jasperan/picooraclaw?style=flat-square&logo=github&label=picooraclaw)](https://github.com/jasperan/picooraclaw)
 
 ## 🚀 What I'm Working On
+
 [![oracle-vector-agent](https://img.shields.io/badge/oracle--vector--agent-Shorter%20Tool%20Output%20for%20Coding%20Agents-0969da?style=flat-square&logo=github)](https://github.com/jasperan/oracle-vector-agent)
 [![omp-agent-sim](https://img.shields.io/badge/omp--agent--sim-Pixel--Art%20Office%20for%20Coding%20Agents-0969da?style=flat-square&logo=github)](https://github.com/jasperan/omp-agent-sim)
-
 [![whatsapp-osint](https://img.shields.io/badge/whatsapp--osint-WhatsApp%20OSINT%20Toolkit-0969da?style=flat-square&logo=github)](https://github.com/jasperan/whatsapp-osint)
 [![leagueoflegends-optimizer](https://img.shields.io/badge/leagueoflegends--optimizer-Gaming%20ML%20Platform-0969da?style=flat-square&logo=github)](https://github.com/oracle-devrel/leagueoflegends-optimizer)
 [![oracle-ai-developer-hub](https://img.shields.io/badge/oracle--ai--developer--hub-AI%20Developer%20Hub-0969da?style=flat-square&logo=github)](https://github.com/oracle-devrel/oracle-ai-developer-hub)
