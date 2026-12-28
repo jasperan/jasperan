@@ -16,6 +16,32 @@ I also develop Open-Source Intelligence (CyberSec) tools sometimes in my free ti
 Follow me if you like Artificial Intelligence, Gaming and cool projects. I promise, everything I do goes opensource.
 
 
+## 🕹️ Project Pages
+
+Each of these projects has its own site, with demos you can try or a guide to how it works. Click a picture to open one.
+
+| [Game of Life](https://jasperan.github.io/game-of-life/) | [Oracle Vector Agent](https://jasperan.github.io/oracle-vector-agent/) | [onnx2oracle](https://jasperan.github.io/onnx2oracle/) |
+| :---: | :---: | :---: |
+| [![Game of Life](./pages/game-of-life.jpg)](https://jasperan.github.io/game-of-life/) | [![Oracle Vector Agent](./pages/oracle-vector-agent.jpg)](https://jasperan.github.io/oracle-vector-agent/) | [![onnx2oracle](./pages/onnx2oracle.jpg)](https://jasperan.github.io/onnx2oracle/) |
+| Draw a few cells and see what they become ([code](https://github.com/jasperan/game-of-life)) | Shorter tool output for coding agents ([code](https://github.com/jasperan/oracle-vector-agent)) | Hugging Face embedding models inside Oracle AI Database ([code](https://github.com/jasperan/onnx2oracle)) |
+| **[After Hours](https://jasperan.github.io/omp-agent-sim/)** | **[Kite & Shears](https://jasperan.github.io/oripark/)** | **[ckg](https://jasperan.github.io/ckg/)** |
+| [![After Hours](./pages/omp-agent-sim.jpg)](https://jasperan.github.io/omp-agent-sim/) | [![Kite & Shears](./pages/oripark.jpg)](https://jasperan.github.io/oripark/) | [![ckg](./pages/ckg.jpg)](https://jasperan.github.io/ckg/) |
+| A live pixel-art office for your coding agents ([code](https://github.com/jasperan/omp-agent-sim)) | A platformer against neural networks that learned by playing each other ([code](https://github.com/jasperan/oripark)) | A code graph that shows what a change touches ([code](https://github.com/jasperan/ckg)) |
+| **[OCI Vision](https://jasperan.github.io/oci-vision-ai/)** | **[OraViz MCP](https://jasperan.github.io/oraviz-mcp/)** | **[AI Congress](https://jasperan.github.io/ai-congress/)** |
+| [![OCI Vision](./pages/oci-vision-ai.jpg)](https://jasperan.github.io/oci-vision-ai/) | [![OraViz MCP](./pages/oraviz-mcp.jpg)](https://jasperan.github.io/oraviz-mcp/) | [![AI Congress](./pages/ai-congress.jpg)](https://jasperan.github.io/ai-congress/) |
+| Inspect every detection and its confidence ([code](https://github.com/jasperan/oci-vision-ai)) | Tables and charts from Oracle AI Database over MCP ([code](https://github.com/jasperan/oraviz-mcp)) | Several models vote on one question, dissent included ([code](https://github.com/jasperan/ai-congress)) |
+
+**Interactive guides and more**
+
+- [Agent Reasoning](https://jasperan.github.io/agent-reasoning/): step through reasoning strategies, from chain of thought to tree search ([code](https://github.com/jasperan/agent-reasoning))
+- [Continual Learning](https://jasperan.github.io/continual-learning/interactive/): ways to teach a small model new knowledge without forgetting ([code](https://github.com/jasperan/continual-learning))
+- [Data in the AI Revolution](https://jasperan.github.io/data-in-ai-revolution/): tokenization, embeddings, attention, RAG and quantization, by hand ([code](https://github.com/jasperan/data-in-ai-revolution))
+- [Emotion Engine](https://jasperan.github.io/emotion-engine/): how personality, stress and trust move between simulated agents ([code](https://github.com/jasperan/emotion-engine))
+- [GLiNER Playground](https://jasperan.github.io/gliner-playground/): pull any kind of entity out of text with a small model ([code](https://github.com/jasperan/gliner-playground))
+- [llm-vis](https://jasperan.github.io/llm-vis/): watch a small transformer read and write one token at a time ([code](https://github.com/jasperan/llm-vis))
+- [Oracle AI Database, From the Ground Up](https://jasperan.github.io/visual-oracledb/): JSON duality views, property graphs and vector search ([code](https://github.com/jasperan/visual-oracledb))
+- [gemma-clipper](https://jasperan.github.io/gemma-clipper/gemma-clipper-slides.html): slides on cutting a video into its best clips, all on your machine ([code](https://github.com/jasperan/gemma-clipper))
+
 ## 🎓 Courses
 
 - [Building Adaptive AI Agents](https://www.deeplearning.ai/courses/building-adaptive-ai-agents) *(DeepLearning.AI x Oracle, 2026)*. Co-instructor with Casius Lee. Turn agent traces into reusable skills, retrieve context with a code knowledge graph, and learn when fine-tuning is worth it.
