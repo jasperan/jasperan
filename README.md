@@ -27,9 +27,9 @@ Each of these projects has its own site, with demos you can try or a guide to ho
 | **[After Hours](https://jasperan.github.io/omp-agent-sim/)** | **[Kite & Shears](https://jasperan.github.io/oripark/)** | **[ckg](https://jasperan.github.io/ckg/)** |
 | [![After Hours](./pages/omp-agent-sim.jpg)](https://jasperan.github.io/omp-agent-sim/) | [![Kite & Shears](./pages/oripark.jpg)](https://jasperan.github.io/oripark/) | [![ckg](./pages/ckg.jpg)](https://jasperan.github.io/ckg/) |
 | A live pixel-art office for your coding agents ([code](https://github.com/jasperan/omp-agent-sim)) | A platformer against neural networks that learned by playing each other ([code](https://github.com/jasperan/oripark)) | A code graph that shows what a change touches ([code](https://github.com/jasperan/ckg)) |
-| **[OCI Vision](https://jasperan.github.io/oci-vision-ai/)** | **[OraViz MCP](https://jasperan.github.io/oraviz-mcp/)** | **[AI Congress](https://jasperan.github.io/ai-congress/)** |
-| [![OCI Vision](./pages/oci-vision-ai.jpg)](https://jasperan.github.io/oci-vision-ai/) | [![OraViz MCP](./pages/oraviz-mcp.jpg)](https://jasperan.github.io/oraviz-mcp/) | [![AI Congress](./pages/ai-congress.jpg)](https://jasperan.github.io/ai-congress/) |
-| Inspect every detection and its confidence ([code](https://github.com/jasperan/oci-vision-ai)) | Tables and charts from Oracle AI Database over MCP ([code](https://github.com/jasperan/oraviz-mcp)) | Several models vote on one question, dissent included ([code](https://github.com/jasperan/ai-congress)) |
+| **[draw-realtime](https://jasperan.github.io/draw-realtime/)** | **[OraViz MCP](https://jasperan.github.io/oraviz-mcp/)** | **[AI Congress](https://jasperan.github.io/ai-congress/)** |
+| [![draw-realtime](./pages/draw-realtime.jpg)](https://jasperan.github.io/draw-realtime/) | [![OraViz MCP](./pages/oraviz-mcp.jpg)](https://jasperan.github.io/oraviz-mcp/) | [![AI Congress](./pages/ai-congress.jpg)](https://jasperan.github.io/ai-congress/) |
+| Draw shapes or play a rocket launch, and watch a diffusion model paint it live ([code](https://github.com/jasperan/draw-realtime)) | Tables and charts from Oracle AI Database over MCP ([code](https://github.com/jasperan/oraviz-mcp)) | Several models vote on one question, dissent included ([code](https://github.com/jasperan/ai-congress)) |
 
 **Interactive guides and more**
 
@@ -39,6 +39,7 @@ Each of these projects has its own site, with demos you can try or a guide to ho
 - [Emotion Engine](https://jasperan.github.io/emotion-engine/): how personality, stress and trust move between simulated agents ([code](https://github.com/jasperan/emotion-engine))
 - [GLiNER Playground](https://jasperan.github.io/gliner-playground/): pull any kind of entity out of text with a small model ([code](https://github.com/jasperan/gliner-playground))
 - [llm-vis](https://jasperan.github.io/llm-vis/): watch a small transformer read and write one token at a time ([code](https://github.com/jasperan/llm-vis))
+- [OCI Vision](https://jasperan.github.io/oci-vision-ai/): inspect every detection and its confidence ([code](https://github.com/jasperan/oci-vision-ai))
 - [Oracle AI Database, From the Ground Up](https://jasperan.github.io/visual-oracledb/): JSON duality views, property graphs and vector search ([code](https://github.com/jasperan/visual-oracledb))
 - [gemma-clipper](https://jasperan.github.io/gemma-clipper/gemma-clipper-slides.html): slides on cutting a video into its best clips, all on your machine ([code](https://github.com/jasperan/gemma-clipper))
 
